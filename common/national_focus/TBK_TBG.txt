@@ -1,0 +1,364 @@
+focus_tree = {
+	id = TBG_Adventurers_Arrival
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			original_tag = TBK
+		}
+	}
+	default = no
+	continuous_focus_position = { x = 0 y = 1000 }
+
+	shared_focus = TBK_a_whole_new_world
+}
+
+### Arrival tree ###
+
+
+#adventurer
+shared_focus = {
+	id = TBK_a_whole_new_world
+	icon = GFX_focus_generic_authoritarian_government
+	cost = 1
+	x = 0
+	y = 1
+	completion_reward = {
+	}
+}
+shared_focus = {
+	id = TBK_chrysoberyl_scout_border
+	icon = GFX_focus_generic_authoritarian_government
+	cost = 1
+	x = -4
+	y = 1
+	mutually_exclusive = { focus = TBK_chrysoberyl_research_food_purchases }
+	relative_position_id = TBK_a_whole_new_world
+	prerequisite = { focus = TBK_a_whole_new_world }
+	completion_reward = {
+		custom_effect_tooltip = TBK_gather_intel_chrysoberyl
+		hidden_effect = {
+			if = { 
+				limit = { has_idea = TBG_puzzle_piece_4 } 
+				swap_ideas = { add_idea = TBG_puzzle_piece_5 remove_idea = TBG_puzzle_piece_4 }
+			}
+			if = { 
+				limit = { has_idea = TBG_puzzle_piece_3 } 
+				swap_ideas = { add_idea = TBG_puzzle_piece_4 remove_idea = TBG_puzzle_piece_3 }
+			}
+			if = { 
+				limit = { has_idea = TBG_puzzle_piece_2 } 
+				swap_ideas = { add_idea = TBG_puzzle_piece_3 remove_idea = TBG_puzzle_piece_2 }
+			}
+			if = { 
+				limit = { has_idea = TBG_puzzle_piece_1 } 
+				swap_ideas = { add_idea = TBG_puzzle_piece_2 remove_idea = TBG_puzzle_piece_1 }
+			}
+			if = { 
+				limit = { has_idea = TBG_puzzle_piece_0 } 
+				swap_ideas = { add_idea = TBG_puzzle_piece_1 remove_idea = TBG_puzzle_piece_0 }
+			}
+		}
+	}
+}
+shared_focus = {
+	id = TBK_chrysoberyl_research_food_purchases
+	icon = GFX_focus_generic_authoritarian_government
+	cost = 1
+	x = -2
+	y = 1
+	mutually_exclusive = { focus = TBK_chrysoberyl_scout_border }
+	relative_position_id = TBK_a_whole_new_world
+	prerequisite = { focus = TBK_a_whole_new_world }
+	completion_reward = {
+		custom_effect_tooltip = TBK_sidequest_train_peasants
+		hidden_effect = {
+			add_ideas = TBG_adventurers_train_peasants
+		}
+	}
+}
+shared_focus = {
+	id = TBK_pudge_beat_up_jerk
+	icon = GFX_focus_generic_authoritarian_government
+	cost = 1
+	x = 2
+	y = 1
+	mutually_exclusive = { focus = TBK_pudge_ambush_spies }
+	relative_position_id = TBK_a_whole_new_world
+	prerequisite = { focus = TBK_a_whole_new_world }
+	completion_reward = {
+		custom_effect_tooltip = TBK_sidequest_free_from_jerk
+		hidden_effect = {
+			add_ideas = TBG_adventurers_attack_legitimate_business
+		}
+	}
+}
+shared_focus = {
+	id = TBK_pudge_ambush_spies
+	icon = GFX_focus_generic_authoritarian_government
+	cost = 1
+	x = 4
+	y = 1
+	mutually_exclusive = { focus = TBK_pudge_beat_up_jerk }
+	relative_position_id = TBK_a_whole_new_world
+	prerequisite = { focus = TBK_a_whole_new_world }
+	completion_reward = {
+		custom_effect_tooltip = TBK_gather_intel_pudge
+		hidden_effect = {
+			if = { 
+				limit = { has_idea = TBG_puzzle_piece_4 } 
+				swap_ideas = { add_idea = TBG_puzzle_piece_5 remove_idea = TBG_puzzle_piece_4 }
+			}
+			if = { 
+				limit = { has_idea = TBG_puzzle_piece_3 } 
+				swap_ideas = { add_idea = TBG_puzzle_piece_4 remove_idea = TBG_puzzle_piece_3 }
+			}
+			if = { 
+				limit = { has_idea = TBG_puzzle_piece_2 } 
+				swap_ideas = { add_idea = TBG_puzzle_piece_3 remove_idea = TBG_puzzle_piece_2 }
+			}
+			if = { 
+				limit = { has_idea = TBG_puzzle_piece_1 } 
+				swap_ideas = { add_idea = TBG_puzzle_piece_2 remove_idea = TBG_puzzle_piece_1 }
+			}
+			if = { 
+				limit = { has_idea = TBG_puzzle_piece_0 } 
+				swap_ideas = { add_idea = TBG_puzzle_piece_1 remove_idea = TBG_puzzle_piece_0 }
+			}
+		}
+	}
+}
+shared_focus = {
+	id = TBK_elytron_interview_victims
+	icon = GFX_focus_generic_authoritarian_government
+	cost = 1
+	x = 0
+	y = 1
+	relative_position_id = TBK_a_whole_new_world
+	prerequisite = { focus = TBK_a_whole_new_world }
+	completion_reward = {
+		custom_effect_tooltip = TBK_gather_intel_elytron
+		country_event = {
+			id = tobuck_adventurers.3
+		}
+		hidden_effect = {
+			if = { 
+				limit = { has_idea = TBG_puzzle_piece_4 } 
+				swap_ideas = { add_idea = TBG_puzzle_piece_5 remove_idea = TBG_puzzle_piece_4 }
+			}
+			if = { 
+				limit = { has_idea = TBG_puzzle_piece_3 } 
+				swap_ideas = { add_idea = TBG_puzzle_piece_4 remove_idea = TBG_puzzle_piece_3 }
+			}
+			if = { 
+				limit = { has_idea = TBG_puzzle_piece_2 } 
+				swap_ideas = { add_idea = TBG_puzzle_piece_3 remove_idea = TBG_puzzle_piece_2 }
+			}
+			if = { 
+				limit = { has_idea = TBG_puzzle_piece_1 } 
+				swap_ideas = { add_idea = TBG_puzzle_piece_2 remove_idea = TBG_puzzle_piece_1 }
+			}
+			if = { 
+				limit = { has_idea = TBG_puzzle_piece_0 } 
+				swap_ideas = { add_idea = TBG_puzzle_piece_1 remove_idea = TBG_puzzle_piece_0 }
+			}
+			add_ideas = TBG_adventurers_stop_extortion			
+		}
+	}
+}
+shared_focus = {
+	id = TBK_overthought_research_records
+	icon = GFX_focus_generic_authoritarian_government
+	cost = 1
+	x = 0
+	y = 1
+	relative_position_id = TBK_elytron_interview_victims
+	prerequisite = { focus = TBK_elytron_interview_victims }
+	prerequisite = { focus = TBK_pudge_beat_up_jerk focus = TBK_pudge_ambush_spies }
+	prerequisite = { focus = TBK_chrysoberyl_scout_border focus = TBK_chrysoberyl_research_food_purchases }
+	completion_reward = {
+		country_event = {
+			id = tobuck_adventurers.4
+		}
+		add_manpower = 6000
+		custom_effect_tooltip = TBK_spawn_antean_test_tp
+		hidden_effect = {
+			if = {
+				limit = {
+					has_template = "Antean Division"
+				}
+				728 = {
+					create_unit = {
+						division = "name = \"1st Antean Volunteers\" division_template = \"Antean Division\" start_experience_factor = 0.5"						owner = TBK
+					}
+				}
+				728 = {
+					create_unit = {
+						division = "name = \"2nd Antean Volunteers\" division_template = \"Antean Division\" start_experience_factor = 0.5"
+						owner = TBK
+					}
+				}
+			}
+			else = {
+				load_oob = "TBK_anteans"
+			}
+		}
+		custom_effect_tooltip = TBK_gather_intel_prepare_raid
+		hidden_effect = {
+			if = { 
+				limit = { has_idea = TBG_puzzle_piece_4 } 
+				swap_ideas = { add_idea = TBG_puzzle_piece_5 remove_idea = TBG_puzzle_piece_4 }
+			}
+			if = { 
+				limit = { has_idea = TBG_puzzle_piece_3 } 
+				swap_ideas = { add_idea = TBG_puzzle_piece_4 remove_idea = TBG_puzzle_piece_3 }
+			}
+			if = { 
+				limit = { has_idea = TBG_puzzle_piece_2 } 
+				swap_ideas = { add_idea = TBG_puzzle_piece_3 remove_idea = TBG_puzzle_piece_2 }
+			}
+			if = { 
+				limit = { has_idea = TBG_puzzle_piece_1 } 
+				swap_ideas = { add_idea = TBG_puzzle_piece_2 remove_idea = TBG_puzzle_piece_1 }
+			}
+			if = { 
+				limit = { has_idea = TBG_puzzle_piece_0 } 
+				swap_ideas = { add_idea = TBG_puzzle_piece_1 remove_idea = TBG_puzzle_piece_0 }
+			}
+		}
+	}
+}
+shared_focus = {
+	id = TBK_borrow_airships_starbright
+	icon = GFX_focus_generic_authoritarian_government
+	cost = 1
+	x = 3
+	y = 1
+	mutually_exclusive = { focus = TBK_do_something_guiding_light }
+	relative_position_id = TBK_overthought_research_records
+	prerequisite = { focus = TBK_overthought_research_records}
+	prerequisite = { focus = TBK_pudge_beat_up_jerk focus = TBK_pudge_ambush_spies }
+	prerequisite = { focus = TBK_chrysoberyl_scout_border focus = TBK_chrysoberyl_research_food_purchases }
+	completion_reward = {
+	}
+}
+shared_focus = {
+	id = TBK_do_something_guiding_light
+	icon = GFX_focus_generic_authoritarian_government
+	cost = 1
+	x = -3
+	y = 1
+	mutually_exclusive = { focus = TBK_borrow_airships_starbright }
+	relative_position_id = TBK_overthought_research_records
+	prerequisite = { focus = TBK_overthought_research_records}
+	prerequisite = { focus = TBK_pudge_beat_up_jerk focus = TBK_pudge_ambush_spies }
+	completion_reward = {
+	}
+}
+shared_focus = {
+	id = TBK_recruit_wallnut_starbright
+	icon = GFX_focus_generic_authoritarian_government
+	cost = 1
+	x = 0
+	y = 1
+	relative_position_id = TBK_borrow_airships_starbright
+	prerequisite = { focus = TBK_borrow_airships_starbright}
+	available = { 
+		tooltip = tbk_adventurers_chose_wallnut
+		has_country_flag = TBG_WALLNUT 
+	}
+	completion_reward = {
+		country_event = {
+			id = tobuck_adventurers.10
+		}
+	}
+}
+shared_focus = {
+	id = TBK_recruit_alesia_guiding_light
+	icon = GFX_focus_generic_authoritarian_government
+	cost = 1
+	x = 0
+	y = 1
+	relative_position_id = TBK_do_something_guiding_light
+	prerequisite = { focus = TBK_do_something_guiding_light}
+	available = { 
+		tooltip = tbk_adventurers_chose_alesia
+		has_country_flag = TBG_ALESIA 
+	}
+	completion_reward = {
+		country_event = {
+			id = tobuck_adventurers.11
+		}
+	}
+}
+
+#adventurer
+shared_focus = {
+	id = TBK_an_impossible_mission
+	icon = GFX_focus_generic_authoritarian_government
+	cost = 1
+	relative_position_id = TBK_overthought_research_records
+	prerequisite = { focus = TBK_recruit_wallnut_starbright focus = TBK_recruit_alesia_guiding_light  }
+	x = 0
+	y = 3
+	ai_will_do = {
+    	factor = 1
+    }
+	completion_reward = {
+		if = {
+			limit = { has_country_flag = TBG_WALNUT }
+			custom_effect_tooltip = {
+				tooltip = TBK_a_big_adventure_wallnut
+				country_event = { id = tobuck_adventurers.12 }
+			}
+		}
+		if = {
+			limit = { has_country_flag = TBG_ALESIA }
+			custom_effect_tooltip = {
+				tooltip = TBK_a_big_adventure_alesia
+				country_event = { id = tobuck_adventurers.13 }
+			}
+		}
+	}
+}
+
+##shared_focus = {
+##	id = TBK_antean_test
+##icon = GFX_focus_generic_authoritarian_government
+##	cost = 1
+##	x = 15
+##	y = 1
+##	relative_position_id = TBK_a_whole_new_world
+##	prerequisite = { TBK_a_whole_new_world }
+##	available_if_capitulated = yes
+##	ai_will_do = {
+##    	factor = 10
+##    }
+##	completion_reward = {
+##		log = "[GetDateText]: [Root.GetName]: Focus TBK_antean_test"
+##		add_manpower = 6000
+##		custom_effect_tooltip = TBK_spawn_antean_test_tp
+##		hidden_effect = {
+##			if = {
+##				limit = {
+##					has_template = "Antean Division"
+##				}
+##				728 = {
+##					create_unit = {
+##						division = "name = \"1st Antean Volunteers\" division_template = \"Antean Division\" start_experience_factor = 0.5"
+##						owner = TBK
+##					}
+##				}
+##				728 = {
+##					create_unit = {
+##						division = "name = \"2nd Antean Volunteers\" division_template = \"Antean Division\" start_experience_factor = 0.5"
+##						owner = TBK
+##					}
+##				}
+##			}
+##			else = {
+##				load_oob = "TBK_anteans"
+##			}
+##		}
+##	}
+##}

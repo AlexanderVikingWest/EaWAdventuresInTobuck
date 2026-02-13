@@ -1,0 +1,124 @@
+characters={
+	TBG_guiding_light = {
+		name = TBG_guiding_light
+		portraits = {
+			army = {
+				large="gfx/leaders/Guiding_Light.tga"
+				small= GFX_idea_TBG_Guiding_Light
+			}
+		}
+		gender = male
+		field_marshal = {
+			traits = { pony_race_trait guiding_light hero_1 }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	TBG_starbright = {
+		name = TBG_starbright
+		portraits = {
+			army = {
+				large="gfx/leaders/Starbright.tga"
+				small= GFX_idea_TBG_Starbright
+			}
+		}
+		gender = male
+		corps_commander = {
+			traits = { pony_race_trait starbright storm_stallion hero_1 }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	TBG_elytron = {
+		name = TBG_elytron
+		portraits = {
+			army = {
+				large="gfx/leaders/Elytron.tga"
+			}
+		}
+		gender = male
+		corps_commander = {
+			traits = { changeling_race_trait elytron hero_1 }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 1
+			logistics_skill = 3
+		}
+	}
+	TBG_chrysoberyl = {
+		name = TBG_chrysoberyl
+		portraits = {
+			army = {
+				large="gfx/leaders/Elytron.tga"
+			}
+		}
+		gender = male
+		corps_commander = {
+			traits = { pony_race_trait chrysoberyl hero_1}
+			skill = 2
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 1
+			logistics_skill = 3
+		}
+	}
+	TBG_overthought = {
+		name = TBG_Overthought
+		portraits = {
+			army = {
+				large="gfx/leaders/Overthought.tga"
+				small= GFX_idea_TBG_Overthought
+			}
+		}
+		gender = male
+		corps_commander = {
+			traits = { pony_race_trait overthought  hero_1}
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = theorist
+			idea_token = arcane_nova
+			ledger = army
+			allowed = {
+				original_tag = TBK
+			}
+			available = {
+				owner = {
+					original_tag = TBK
+				}
+			}
+			visible = {
+				owner = {
+					original_tag = TBK
+				}
+			}
+			research_bonus = {
+				magical_tech = 0.05
+			}
+
+			traits = { military_theorist }
+		}
+		scientist = {
+			traits = {  scientist_trait_race_expert scientist_trait_brilliant_theorist }
+			skills = {
+				specialization_magical = 2
+			}
+			visible = {
+				owner = {
+					original_tag = TBK
+				}
+			}
+		}
+	}
+}

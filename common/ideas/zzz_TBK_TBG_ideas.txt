@@ -1,0 +1,76 @@
+ideas = {
+	country = {
+		TBG_puzzle_piece_1 ={
+			picture = TBG_puzzle_piece_1
+			targeted_modifier = {
+				tag = BAT 
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+		}
+		TBG_puzzle_piece_2 ={
+			picture = TBG_puzzle_piece_2
+			targeted_modifier = {
+				tag = BAT 
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+		}
+		TBG_puzzle_piece_3 ={
+			picture = TBG_puzzle_piece_3
+			targeted_modifier = {
+				tag = BAT 
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+			modifier = {
+				recon_factor = 0.2
+			}
+		}
+		TBG_puzzle_piece_4 ={
+			picture = TBG_puzzle_piece_4
+			targeted_modifier = {
+				tag = BAT 
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.15
+			}
+			modifier = {
+				recon_factor = 0.2
+			}
+		}
+		TBG_puzzle_piece_5 ={
+			picture = TBG_puzzle_piece_5
+			targeted_modifier = {
+				tag = BAT 
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.15
+			}
+			modifier = {
+				recon_factor = 0.2
+				experience_gain_army_unit = 0.5
+			}
+		}
+		#blocks warlord supply taking in small part
+		TBG_adventurers_train_peasants={
+			picture = unhappy_army_3
+			modifier = {
+				conscription_factor = -0.10
+				supply_consumption_factor = 0.2
+			}
+		}
+		#blocks warlord monetary income in small part
+		TBG_adventurers_stop_extortion={
+			picture = great_depression
+			modifier = {
+				political_power_factor = -0.15
+				army_org_factor = -0.085
+			}
+		}
+		#blocks seedy business that was paying bribes to have the govt look the other way
+		TBG_adventurers_attack_legitimate_business={
+			modifier = {
+				consumer_goods_factor = 0.1
+			}
+		}
+	}
+}

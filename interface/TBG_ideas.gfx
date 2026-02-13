@@ -1,0 +1,26 @@
+spriteTypes = {
+    spriteType = {
+        name = GFX_idea_TBG_puzzle_piece_0
+        textureFile = "gfx/interface/ideas/NLR_Darkmoon.dds"
+    }
+    spriteType = {
+        name = GFX_idea_TBG_puzzle_piece_1
+        textureFile = "gfx/interface/ideas/TBG_puzzle_piece_1.dds"
+    }
+    spriteType = {
+        name = GFX_idea_TBG_puzzle_piece_2
+        textureFile = "gfx/interface/ideas/TBG_puzzle_piece_2.dds"
+    }
+    spriteType = {
+        name = GFX_idea_TBG_puzzle_piece_3
+        textureFile = "gfx/interface/ideas/TBG_puzzle_piece_3.dds"
+    }
+    spriteType = {
+        name = GFX_idea_TBG_puzzle_piece_4
+        textureFile = "gfx/interface/ideas/TBG_puzzle_piece_4.dds"
+    }
+    spriteType = {
+        name = GFX_idea_TBG_puzzle_piece_5
+        textureFile = "gfx/interface/ideas/TBG_puzzle_piece_5.dds"
+    }
+}

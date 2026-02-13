@@ -1,0 +1,38 @@
+spriteTypes = {
+    spriteType = {
+        name = GFX_trait_guiding_light
+        textureFile = "gfx/interface/traits/trait_guiding_light.tga"
+    }
+    spriteType = {
+        name = GFX_trait_starbright
+        textureFile = "gfx/interface/traits/trait_starbright.tga"
+    }
+    spriteType = {
+        name = GFX_trait_elytron
+        textureFile = "gfx/interface/traits/trait_elytron.tga"
+    }
+    spriteType = {
+        name = GFX_trait_storm_stallion
+        textureFile = "gfx/interface/traits/trait_storm_stallion.tga"
+    }
+    spriteType = {
+        name = GFX_trait_overthought
+        textureFile = "gfx/interface/traits/trait_overthought.tga"
+    }
+    spriteType = {
+        name = GFX_trait_hero_1
+        textureFile = "gfx/interface/traits/personal/trait_promising_general.dds"
+    }
+    spriteType = {
+        name = GFX_idea_TBG_Guiding_Light
+        textureFile = "gfx/interface/ideas/TBG_Advisor_Guiding_Light.tga"
+    }
+    spriteType = {
+        name = GFX_idea_TBG_Starbright
+        textureFile = "gfx/interface/ideas/TBG_Advisor_Starbright.tga"
+    }
+    spriteType = {
+        name = GFX_idea_TBG_Overthought
+        textureFile = "gfx/interface/ideas/TBG_Advisor_Overthought.tga"
+    }
+}

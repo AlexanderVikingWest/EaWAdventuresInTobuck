@@ -1,0 +1,133 @@
+﻿add_namespace = tobuck_adventurers
+
+country_event = { ### Focus The Art of the Deal
+	id = tobuck_adventurers.1
+	title = tobuck_adventurers.1.t
+	desc = tobuck_adventurers.1.d
+	is_triggered_only = yes
+	option = {
+		name = tobuck_adventurers.1.a
+		TBK = { 
+			country_event = {
+				id = tobuck_adventurers.2
+				days = 3
+			}
+		}
+	}
+}
+
+country_event = { ### the adventurers arrive
+	id = tobuck_adventurers.2
+	title = tobuck_adventurers.2.t
+	desc = tobuck_adventurers.2.d
+	is_triggered_only = yes
+	picture = GFX_event_zebrica_1
+	option = {
+		name = tobuck_adventurers.2.a
+		hidden_effect = {
+			TBK = {
+				if = {
+					limit = {
+						NOT = { has_focus_tree = TBG_Adventurers_Arrival }
+					}
+					load_focus_tree = {
+						tree = TBG_Adventurers_Arrival
+						keep_completed = no
+					}
+					complete_national_focus = TBK_a_whole_new_world
+				}
+			}
+		}
+	}		
+}
+
+country_event = { ### Elytron Interviews Victim stops extortionists
+	id = tobuck_adventurers.3
+	title = tobuck_adventurers.3.t
+	desc = tobuck_adventurers.3.d
+	is_triggered_only = yes
+	picture = GFX_event_zebrica_1
+	option = {
+		name = tobuck_adventurers.3.a
+	}
+}
+
+country_event = { ### Overthought researches the raiders
+	id = tobuck_adventurers.4
+	title = tobuck_adventurers.4.t
+	desc = tobuck_adventurers.4.d
+	is_triggered_only = yes
+	picture = GFX_event_zebrica_1
+	option = {
+		name = tobuck_adventurers.4.a
+		TBK = { 
+			country_event = {
+				id = tobuck_adventurers.5
+				days = 5
+			}
+		}
+	}
+}
+
+country_event = { ### Party Decides who to recruit
+	id = tobuck_adventurers.5
+	title = tobuck_adventurers.5.t
+	desc = tobuck_adventurers.5.d
+	is_triggered_only = yes
+	picture = GFX_event_zebrica_1
+	option = {
+	    #recruit walnut
+		name = tobuck_adventurers.5.a
+		set_country_flag = TBG_WALLNUT
+	}
+	option = {
+		#recruit alesia
+		name = tobuck_adventurers.5.b
+		set_country_flag = TBG_ALESIA
+	}
+}
+
+country_event = { ### recruit walnut
+	id = tobuck_adventurers.10
+	title = tobuck_adventurers.10.t
+	desc = tobuck_adventurers.10.d
+	is_triggered_only = yes
+	picture = GFX_event_zebrica_1
+	option = {
+		name = tobuck_adventurers.10.a
+	}
+}
+
+country_event = { ### recruit alesia
+	id = tobuck_adventurers.11
+	title = tobuck_adventurers.11.t
+	desc = tobuck_adventurers.11.d
+	is_triggered_only = yes
+	picture = GFX_event_zebrica_1
+	option = {
+		name = tobuck_adventurers.11.a
+	}
+}
+
+country_event = { ### raid walnut
+	id = tobuck_adventurers.12
+	title = tobuck_adventurers.12.t
+	desc = tobuck_adventurers.12.d
+	is_triggered_only = yes
+	picture = GFX_event_zebrica_1
+	option = {
+		name = tobuck_adventurers.12.a
+	}
+}
+
+country_event = { ### raid alesia
+	id = tobuck_adventurers.13
+	title = tobuck_adventurers.13.t
+	desc = tobuck_adventurers.13.d
+	is_triggered_only = yes
+	picture = GFX_event_zebrica_1
+	option = {
+		name = tobuck_adventurers.13.a
+	}
+}
+

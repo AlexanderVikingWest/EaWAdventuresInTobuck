@@ -1,0 +1,40 @@
+ability = {
+    ## Guiding Light Big Dreams
+    big_dreams = {
+        name = ABILITY_TEMP_BIG_DREAMS
+        desc = ABILITY_TEMP_BIG_DREAMS
+        sound_effect = command_power_ability_offensive
+        icon = GFX_ability_force_attack
+
+        type = army_leader
+
+        allowed = {
+            has_trait = guiding_light
+            OWNER = {
+                tag = TBK
+                ## has_country_flag = TBGBig_Dreams_Flag
+            }
+        }
+
+        unit_modifiers = {
+            army_defence_factor = 0.3
+            army_attack_factor = 0.3
+            breakthrough_factor = 0.3
+            combat_width_factor = 0.3
+        }
+
+        one_time_effect = {
+            add_temporary_buff_to_units = {
+                combat_offense = 0.2
+                combat_breakthrough = 0.25
+                str_damage_multiplier = 0.3
+
+                days = 7
+                tooltip = ABILITY_BIG_DREAMS_TOOLTIP
+            }
+        }
+
+        cost = 0.25
+        duration = 168
+        cooldown = 336
+    }
